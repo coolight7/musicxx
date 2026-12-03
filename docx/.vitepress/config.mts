@@ -5,9 +5,9 @@ export default defineConfig({
   lang: 'zh-Hans',
   title: "拟声",
   head: [
-    ["meta", { name: "keywords", content: "拟声,拟声app,音乐,歌词弹幕,状态栏歌词,桌面歌词,悬浮歌词,共享与控制,下载,新拟物,音乐云盘,阿里云盘,百度云盘,webdav,coolight,musicxx,mimicrymusic,mymusic,download,music,lyric,mediaplayer,app,android,ios,windows,macos,linux" }]
+    ["meta", { name: "keywords", content: "拟声,拟声app,音乐,歌词弹幕,状态栏歌词,桌面歌词,悬浮歌词,共享与控制,一起听,下载,新拟物,音乐云盘,阿里云盘,百度云盘,webdav,coolight,musicxx,mimicrymusic,mymusic,download,music,lyric,mediaplayer,app,android,ios,windows,macos,linux,插件,外部插件,着色器,AI,MCP,命令行,副歌分析,锁屏音乐,桌面小部件" }]
   ],
-  description: "拟物风音视频播放器",
+  description: "本地/云盘/NAS全格式+插件化音视频播放器；自定义/AI 开发插件、歌词弹幕、跨设备共享与控制",
   appearance: "dark",
   lastUpdated: true,
   themeConfig: {
@@ -17,6 +17,8 @@ export default defineConfig({
       { text: '下载', link: 'https://download.music.bool.run/' },
       { text: '了解拟声', link: '/info/' },
       { text: '使用帮助', link: '/help/' },
+      { text: '插件', link: '/help/plugins/' },
+      { text: 'AI 与命令行', link: '/help/ai/' },
       { text: '关于作者', link: '/about/author/' },
     ],
 
@@ -27,6 +29,8 @@ export default defineConfig({
           { text: '下载', link: 'https://download.music.bool.run/' },
           { text: '了解拟声', link: '/info/' },
           { text: '使用帮助', link: '/help/' },
+          { text: '插件', link: '/help/plugins/' },
+          { text: 'AI 与命令行', link: '/help/ai/' },
           { text: '拟声++', link: '/musicPlusPlus/' },
           { text: '开发记录', link: '/develop/' },
         ]
